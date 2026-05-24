@@ -1,0 +1,136 @@
+/* ==========================================================================
+   Balaji Fast Food - Keyframe Animations & Micro-Effects
+   ========================================================================== */
+
+/* Spinner Animation */
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Chatbot Typing Animation */
+@keyframes typing {
+    0%, 80%, 100% {
+        transform: scale(0.6);
+        opacity: 0.4;
+    }
+    40% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Floating Animation for WhatsApp / Icons */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.floating-effect {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Floating Particles (Hero Background) */
+@keyframes floatParticle {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.1;
+    }
+    50% {
+        opacity: 0.3;
+    }
+    100% {
+        transform: translateY(-100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Text Typing Animation Cursor */
+.typed-cursor {
+    color: var(--secondary);
+    font-size: inherit;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+/* Pulse Glow Effects */
+@keyframes pulseGlow {
+    0% {
+        box-shadow: 0 0 10px rgba(229, 57, 53, 0.4), 0 0 30px rgba(229, 57, 53, 0.2);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(229, 57, 53, 0.7), 0 0 40px rgba(229, 57, 53, 0.4);
+    }
+    100% {
+        box-shadow: 0 0 10px rgba(229, 57, 53, 0.4), 0 0 30px rgba(229, 57, 53, 0.2);
+    }
+}
+
+.pulse-glow {
+    animation: pulseGlow 3s infinite ease-in-out;
+}
+
+/* Animated Gradient Backgrounds */
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.animated-gradient {
+    background: linear-gradient(-45deg, #0b0b0d, #141418, #181010, #0b0b0d);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+}
+
+/* Page Transitions Overlay */
+.page-transition-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--primary);
+    z-index: 999999;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.6s cubic-bezier(0.85, 0, 0.15, 1);
+}
+
+.page-transition-overlay.active {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+/* Button Shine Effect */
+.btn-premium::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: all 0.6s;
+    z-index: -1;
+}
+
+.btn-premium:hover::before {
+    left: 100%;
+}

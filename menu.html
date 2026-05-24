@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Balaji Fast Food</title>
+    <meta name="description" content="Explore our extensive menu featuring premium Garlic Bread, Pizzas, Sandwiches, crispy Fries, authentic Dosas, Indo-Chinese noodles, starters, pasta and hot soups.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/1046/1046747.png">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom Style CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Page Specific Styles -->
+    <style>
+        .menu-header-section {
+            padding: 150px 0 60px;
+            background: linear-gradient(to bottom, rgba(11,11,13,0.8), rgba(11,11,13,1)), url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=1600&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .menu-tabs-wrapper {
+            display: flex;
+            overflow-x: auto;
+            white-space: nowrap;
+            padding: 10px 5px 20px;
+            margin-bottom: 40px;
+            gap: 12px;
+            justify-content: flex-start;
+        }
+
+        /* Center tabs on larger viewports */
+        @media (min-width: 992px) {
+            .menu-tabs-wrapper {
+                justify-content: center;
+                flex-wrap: wrap;
+                overflow-x: visible;
+                white-space: normal;
+            }
+        }
+
+        .menu-tab-btn {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--glass-border);
+            color: var(--text-white);
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .menu-tab-btn.active, .menu-tab-btn:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+            box-shadow: 0 4px 15px var(--primary-glow);
+            color: var(--text-white);
+        }
+
+        .search-box-wrapper {
+            max-width: 600px;
+            margin: 0 auto 30px;
+            position: relative;
+        }
+
+        .search-input-custom {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--glass-border);
+            border-radius: 50px;
+            padding: 15px 25px 15px 55px;
+            color: var(--text-white);
+            font-size: 15px;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .search-input-custom:focus {
+            border-color: var(--secondary);
+            box-shadow: 0 0 15px var(--secondary-glow);
+        }
+
+        .search-icon-custom {
+            position: absolute;
+            left: 22px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+            font-size: 18px;
+        }
+
+        #menu-grid {
+            transition: opacity 0.3s ease;
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="animated-gradient">
+
+    <!-- Sticky Glassmorphism Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom scrolled">
+        <div class="container">
+            <a class="navbar-brand-custom" href="index.html">
+                <i class="fas fa-fire text-danger"></i> Balaji <span>Fast Food</span>
+            </a>
+            <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars fs-4"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto navbar-nav-custom mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom active" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="menu.html" class="btn btn-premium btn-premium-primary py-2 px-4">Order Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Header -->
+    <section class="menu-header-section">
+        <div class="container">
+            <div class="section-subtitle">Our Offerings</div>
+            <h1 class="text-white fw-bold mb-3">Explore Our Menu</h1>
+            <p class="text-muted max-width-600 mx-auto">Discover mouth-watering dishes crafted dynamically to bring you the best culinary experience.</p>
+        </div>
+    </section>
+
+    <!-- Menu Search & Filter System -->
+    <section class="section-padding py-5">
+        <div class="container">
+            <!-- Search Bar -->
+            <div class="search-box-wrapper" data-aos="fade-up">
+                <i class="fas fa-search search-icon-custom"></i>
+                <input type="text" id="menu-search" class="search-input-custom" placeholder="Search for dishes (e.g. Pizza, Dosa, Noodles)...">
+            </div>
+
+            <!-- Category Pills/Tabs -->
+            <div class="menu-tabs-wrapper" id="menu-tabs" data-aos="fade-up" data-aos-delay="100">
+                <button class="menu-tab-btn active" data-category="all">All Items</button>
+                <button class="menu-tab-btn" data-category="garlic-bread">Garlic Bread</button>
+                <button class="menu-tab-btn" data-category="pizza">Pizza</button>
+                <button class="menu-tab-btn" data-category="sandwich">Sandwich</button>
+                <button class="menu-tab-btn" data-category="fries">Fries</button>
+                <button class="menu-tab-btn" data-category="dosa">Dosa</button>
+                <button class="menu-tab-btn" data-category="chinese-dosa">Chinese Dosa</button>
+                <button class="menu-tab-btn" data-category="special-dosa">Special Dosa</button>
+                <button class="menu-tab-btn" data-category="rice">Fried Rice</button>
+                <button class="menu-tab-btn" data-category="noodles">Noodles</button>
+                <button class="menu-tab-btn" data-category="starters">Starters</button>
+                <button class="menu-tab-btn" data-category="soup">Soup</button>
+                <button class="menu-tab-btn" data-category="pasta">Pasta</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="row g-4" id="menu-grid" data-aos="fade-up" data-aos-delay="200">
+                <!-- Dynamically populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a class="footer-logo" href="index.html">
+                        <i class="fas fa-fire text-danger"></i> Balaji <span>Fast Food</span>
+                    </a>
+                    <p class="footer-col-desc">
+                        Serving premium, mouth-watering quick bites and local delicacies. 100% vegetarian, prepared under high hygiene standards.
+                    </p>
+                    <div class="footer-social-links">
+                        <a href="#" class="footer-social-btn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-btn"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer-social-btn"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-heading text-white">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="menu.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading text-white">Business Hours</h4>
+                    <ul class="footer-links">
+                        <li>
+                            <div class="d-flex justify-content-between text-muted">
+                                <span>Mon - Sun:</span>
+                                <span>11:30 AM - 11:00 PM</span>
+                            </div>
+                        </li>
+                        <li class="mt-3">
+                            <span class="text-white">Status: </span>
+                            <span id="timing-status" class="badge">Checking...</span>
+                        </li>
+                    </ul>
+                    <div class="footer-contact-item mt-4">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 99200 99200</span>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading text-white">Find Us</h4>
+                    <div class="footer-map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3772.6616428786884!2d73.01188177579621!3d19.034571953282218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d1547.0!2d73.0142!3d19.0345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Balaji Fast Food. All Rights Reserved. Created with ❤️ for Food Lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Actions -->
+    <a href="https://wa.me/919920099200?text=Hi%20Balaji%20Fast%20Food%2C%20I%20would%20like%20to%20view%20the%20menu%20and%20order." class="floating-whatsapp floating-effect" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <button class="scroll-top" id="scrollTopBtn">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Chatbot Toggle Button & Floating Dialog -->
+    <button class="chatbot-toggle" id="chatbot-toggle">
+        <span class="chat-badge"></span>
+        <i class="fas fa-comment-dots"></i>
+    </button>
+
+    <div class="chat-container glass-panel" id="chat-container">
+        <div class="chat-header">
+            <div class="chat-bot-profile">
+                <div class="chat-bot-avatar"><i class="fas fa-robot"></i></div>
+                <div class="chat-bot-info">
+                    <h4 class="text-white">Balaji Bot</h4>
+                    <span class="chat-bot-status">Online</span>
+                </div>
+            </div>
+            <button class="chat-close-btn" id="chat-close-btn"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <!-- Messages render dynamically -->
+        </div>
+        <div style="padding: 0 15px; background: rgba(20, 20, 24, 0.95);">
+            <div class="chat-suggestions">
+                <button class="chat-suggestion-btn" onclick="handleSuggestion('timing')">Timings?</button>
+                <button class="chat-suggestion-btn" onclick="handleSuggestion('menu')">Show Menu</button>
+                <button class="chat-suggestion-btn" onclick="handleSuggestion('pizza')">Best Pizza?</button>
+                <button class="chat-suggestion-btn" onclick="handleSuggestion('dosa')">Best Dosa?</button>
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" class="chat-input" id="chat-input" placeholder="Type a message...">
+            <button class="chat-send-btn" id="chat-send-btn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Scroll Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom Execution Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+</html>

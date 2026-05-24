@@ -1,0 +1,134 @@
+/* ==========================================================================
+   Balaji Fast Food - Responsiveness and Mobile-First Adjustments
+   ========================================================================== */
+
+/* Large screens and Desktops */
+@media (max-width: 1200px) {
+    .hero-title {
+        font-size: 45px;
+    }
+}
+
+/* Tablets and Landscape Viewports */
+@media (max-width: 991px) {
+    .section-padding {
+        padding: 70px 0;
+    }
+    
+    .navbar-collapse {
+        background: rgba(15, 15, 18, 0.95);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid var(--glass-border);
+        border-radius: 15px;
+        padding: 20px;
+        margin-top: 15px;
+    }
+    
+    .navbar-nav-custom {
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .hero-content {
+        margin-left: 5%;
+        padding-right: 5%;
+    }
+    
+    .hero-title {
+        font-size: 38px;
+    }
+    
+    .about-experience-badge {
+        position: relative;
+        bottom: 0;
+        right: 0;
+        margin-top: 30px;
+        max-width: 250px;
+    }
+    
+    .chat-container {
+        width: 90%;
+        right: 5%;
+        left: 5%;
+        bottom: 90px;
+        height: 450px;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 767px) {
+    .hero-title {
+        font-size: 32px;
+    }
+    
+    .hero-desc {
+        font-size: 14px;
+    }
+    
+    .hero-ctas {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .btn-premium {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .section-title {
+        font-size: 28px;
+    }
+    
+    .counter-box {
+        border-bottom: 1px solid var(--glass-border);
+    }
+    
+    .counter-box:last-child {
+        border-bottom: none;
+    }
+    
+    .testimonial-card {
+        padding: 25px;
+    }
+    
+    .testimonial-card::after {
+        left: 20px;
+        font-size: 50px;
+    }
+    
+    .floating-whatsapp {
+        bottom: 20px;
+        left: 20px;
+        width: 50px;
+        height: 50px;
+        font-size: 26px;
+    }
+    
+    .scroll-top {
+        bottom: 20px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+    
+    .chatbot-toggle {
+        bottom: 20px;
+        right: 80px;
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+    }
+}
+
+/* Small Mobiles */
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 28px;
+    }
+    
+    .navbar-brand-custom {
+        font-size: 20px;
+    }
+}

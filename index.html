@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balaji Fast Food | Delicious Fast Food Delivered Fresh</title>
+    <meta name="description" content="Welcome to Balaji Fast Food! Indulge in premium quality Dosas, Pizzas, Sandwiches, Chinese starters, Pasta and more in Nerul, Navi Mumbai. Delivered fresh and piping hot.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/1046/1046747.png">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- SwiperJS CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    
+    <!-- Custom Style CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="animated-gradient">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-logo">Balaji Fast Food</div>
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Sticky Glassmorphism Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a class="navbar-brand-custom" href="index.html">
+                <i class="fas fa-fire text-danger"></i> Balaji <span>Fast Food</span>
+            </a>
+            <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars fs-4"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto navbar-nav-custom mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link-custom active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="menu.html" class="btn btn-premium btn-premium-primary py-2 px-4">Order Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Fullscreen Hero Section -->
+    <section class="hero-section">
+        <!-- Background Slider -->
+        <div class="swiper hero-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1600&auto=format&fit=crop');"></div>
+                <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1668236543090-82eba5ee5976?q=80&w=1600&auto=format&fit=crop');"></div>
+                <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=1600&auto=format&fit=crop');"></div>
+            </div>
+        </div>
+        
+        <!-- Floating Particles Container -->
+        <div id="hero-particles" style="position:absolute; top:0; left:0; width:100%; height:100%; overflow:hidden; z-index:1;"></div>
+
+        <!-- Content Overlay -->
+        <div class="container position-relative" style="z-index: 2;">
+            <div class="hero-content">
+                <div class="hero-badge">Welcome to Flavor Paradise</div>
+                <h1 class="hero-title text-white fw-extrabold">
+                    Delicious Fast Food <br><span id="typed-text"></span>
+                </h1>
+                <p class="hero-desc text-muted">
+                    Savor the finest fusion of South Indian Dosas, Italian Pizzas, and spicy Indo-Chinese appetizers. Handcrafted fresh, with authentic ingredients.
+                </p>
+                <div class="hero-ctas">
+                    <a href="menu.html" class="btn btn-premium btn-premium-primary">View Menu <i class="fas fa-arrow-right ms-2"></i></a>
+                    <a href="contact.html" class="btn btn-premium btn-premium-secondary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-padding" id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="about-img-box">
+                        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=800&auto=format&fit=crop" alt="Kitchen Chef Cooking" class="about-img">
+                        <div class="about-experience-badge">
+                            <h3>10+</h3>
+                            <p>Years of Legacy</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="section-subtitle">Our Legacy</div>
+                    <h2 class="section-title text-white mb-4">Serving Joy and Taste Since 2016</h2>
+                    <p class="text-muted mb-4">
+                        Balaji Fast Food started with a simple vision: to bring gourmet-style vegetarian street food and quick bites to Navi Mumbai. Our secret lies in freshly prepared batters, house-made chili sauces, and our commitment to hygiene and flavor.
+                    </p>
+                    <p class="text-muted mb-5">
+                        Whether you are craving the classic cheese masala dosa, looking for a double cheese pizza, or want to enjoy spicy Schezwan noodles, we have something to make your taste buds dance.
+                    </p>
+                    <div class="row g-4">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center gap-3">
+                                <i class="fas fa-heart text-danger fs-3"></i>
+                                <div>
+                                    <h5 class="mb-0 text-white">100% Vegetarian</h5>
+                                    <small class="text-muted">Pure & Clean Preparation</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center gap-3">
+                                <i class="fas fa-truck text-warning fs-3"></i>
+                                <div>
+                                    <h5 class="mb-0 text-white">Quick Delivery</h5>
+                                    <small class="text-muted">Across Nerul & Surroundings</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Dishes Section -->
+    <section class="section-padding" style="background: rgba(255, 255, 255, 0.02); border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Top Sellers</span>
+                <h2 class="section-title text-white">Our Popular Dishes</h2>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="food-card">
+                        <div class="food-card-badge">Top Seller</div>
+                        <div class="food-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&auto=format&fit=crop&q=80" alt="Balaji Special Pizza" class="food-card-img">
+                        </div>
+                        <div class="food-card-content">
+                            <div class="food-card-header">
+                                <h3 class="food-card-title">Balaji Special Pizza</h3>
+                                <span class="food-card-price">₹240</span>
+                            </div>
+                            <p class="food-card-desc">Signature double cheese crust topped with paneer cubes, olives, capsicum, onions, sweet corn, and hot chilies.</p>
+                            <div class="food-card-footer">
+                                <div class="spice-indicator">
+                                    <i class="fas fa-pepper-hot"></i>
+                                    <i class="fas fa-pepper-hot text-muted opacity-25"></i>
+                                    <i class="fas fa-pepper-hot text-muted opacity-25"></i>
+                                </div>
+                                <a href="menu.html" class="btn btn-sm btn-outline-danger">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="food-card">
+                        <div class="food-card-badge">Chef Choice</div>
+                        <div class="food-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=500&auto=format&fit=crop&q=80" alt="Jini Dosa" class="food-card-img">
+                        </div>
+                        <div class="food-card-content">
+                            <div class="food-card-header">
+                                <h3 class="food-card-title">Special Jini Dosa</h3>
+                                <span class="food-card-price">₹130</span>
+                            </div>
+                            <p class="food-card-desc">Mumbai-styled thin crepe rolled with dynamic chili garlic paste, cheese, finely sliced cabbage, and spring onions.</p>
+                            <div class="food-card-footer">
+                                <div class="spice-indicator">
+                                    <i class="fas fa-pepper-hot"></i>
+                                    <i class="fas fa-pepper-hot"></i>
+                                    <i class="fas fa-pepper-hot text-muted opacity-25"></i>
+                                </div>
+                                <a href="menu.html" class="btn btn-sm btn-outline-danger">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6 d-md-block d-none d-lg-block" data-aos="fade-up" data-aos-delay="300">
+                    <div class="food-card">
+                        <div class="food-card-badge">Popular</div>
+                        <div class="food-card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500&auto=format&fit=crop&q=80" alt="Special Grill Sandwich" class="food-card-img">
+                        </div>
+                        <div class="food-card-content">
+                            <div class="food-card-header">
+                                <h3 class="food-card-title">Balaji Special Grill</h3>
+                                <span class="food-card-price">₹150</span>
+                            </div>
+                            <p class="food-card-desc">Three layered jumbo bread grilled with spicy mayonnaise, paneer tikka chunks, loaded cheese, and freshly cut veggies.</p>
+                            <div class="food-card-footer">
+                                <div class="spice-indicator">
+                                    <i class="fas fa-pepper-hot"></i>
+                                    <i class="fas fa-pepper-hot text-muted opacity-25"></i>
+                                    <i class="fas fa-pepper-hot text-muted opacity-25"></i>
+                                </div>
+                                <a href="menu.html" class="btn btn-sm btn-outline-danger">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="menu.html" class="btn btn-premium btn-premium-primary">View Full Menu <i class="fas fa-utensils ms-2"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Standards</span>
+                <h2 class="section-title text-white">Why Food Lovers Choose Us</h2>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="value-card">
+                        <div class="value-icon-box"><i class="fas fa-leaf"></i></div>
+                        <h4 class="value-title text-white">Fresh Ingredients</h4>
+                        <p class="value-desc">Veggies chopped daily, freshly kneaded dough, and house-made batters.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="value-card">
+                        <div class="value-icon-box"><i class="fas fa-truck-fast"></i></div>
+                        <h4 class="value-title text-white">Super Fast Delivery</h4>
+                        <p class="value-desc">Piping hot food delivered straight to your home in under 45 minutes.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="value-card">
+                        <div class="value-icon-box"><i class="fas fa-hands-wash"></i></div>
+                        <h4 class="value-title text-white">Hygiene Standards</h4>
+                        <p class="value-desc">Clean cooking workspace, sanitized packages, and thermal checks.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="value-card">
+                        <div class="value-icon-box"><i class="fas fa-pepper-hot"></i></div>
+                        <h4 class="value-title text-white">Authentic Spices</h4>
+                        <p class="value-desc">Traditional spices and recipes giving that rich, savory, local flavor profile.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Counters Section -->
+    <section class="section-padding counter-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-sm-6">
+                    <div class="counter-box">
+                        <div class="counter-num" data-target="50" data-suffix="+">0</div>
+                        <div class="counter-title">Menu Dishes</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="counter-box">
+                        <div class="counter-num" data-target="10000" data-suffix="+">0</div>
+                        <div class="counter-title">Happy Customers</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="counter-box">
+                        <div class="counter-num" data-target="10" data-suffix="+">0</div>
+                        <div class="counter-title">Years Legacy</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="counter-box">
+                        <div class="counter-num" data-target="5" data-suffix="+">0</div>
+                        <div class="counter-title">Master Chefs</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Slider Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title text-white">What Our Customers Say</h2>
+            </div>
+            
+            <div class="swiper testimonial-slider" data-aos="zoom-in">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide testimonial-card">
+                        <p class="testimonial-quote">"The Jini Dosa here is unmatched! Extremely buttery and crispy. They roll it so nicely. It's a must-try for everyone in Nerul."</p>
+                        <div class="testimonial-user">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="Rohan Verma" class="testimonial-avatar">
+                            <h5 class="testimonial-name text-white">Rohan Verma</h5>
+                            <span class="testimonial-role">Local Guide</span>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide testimonial-card">
+                        <p class="testimonial-quote">"I order their Paneer Tikka Pizza and Schezwan Noodles at least once a week. The home delivery is very quick, and it always arrives hot!"</p>
+                        <div class="testimonial-user">
+                            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100&auto=format&fit=crop" alt="Neha Sharma" class="testimonial-avatar">
+                            <h5 class="testimonial-name text-white">Neha Sharma</h5>
+                            <span class="testimonial-role">Student</span>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide testimonial-card">
+                        <p class="testimonial-quote">"Balaji Fast Food stands out for their hygiene and pure veg quality. The staff is polite, and their custom Schezwan chutney is simply outstanding!"</p>
+                        <div class="testimonial-user">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop" alt="Amit Patel" class="testimonial-avatar">
+                            <h5 class="testimonial-name text-white">Amit Patel</h5>
+                            <span class="testimonial-role">Resident</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination mt-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a class="footer-logo" href="index.html">
+                        <i class="fas fa-fire text-danger"></i> Balaji <span>Fast Food</span>
+                    </a>
+                    <p class="footer-col-desc">
+                        Serving premium, mouth-watering quick bites and local delicacies. 100% vegetarian, prepared under high hygiene standards.
+                    </p>
+                    <div class="footer-social-links">
+                        <a href="#" class="footer-social-btn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-btn"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer-social-btn"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-heading text-white">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="menu.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading text-white">Business Hours</h4>
+                    <ul class="footer-links">
+                        <li>
+                            <div class="d-flex justify-content-between text-muted">
+                                <span>Mon - Sun:</span>
+                                <span>11:30 AM - 11:00 PM</span>
+                            </div>
+                        </li>
+                        <li class="mt-3">
+                            <span class="text-white">Status: </span>
+                            <span id="timing-status" class="badge">Checking...</span>
+                        </li>
+                    </ul>
+                    <div class="footer-contact-item mt-4">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 99200 99200</span>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading text-white">Find Us</h4>
+                    <div class="footer-map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3772.6616428786884!2d73.01188177579621!3d19.034571953282218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d1547.0!2d73.0142!3d19.0345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Balaji Fast Food. All Rights Reserved. Created with ❤️ for Food Lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Actions -->
+    <a href="https://wa.me/919920099200?text=Hi%20Balaji%20Fast%20Food%2C%20I%20would%20like%20to%20view%20the%20menu%20and%20order." class="floating-whatsapp floating-effect" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <button class="scroll-top" id="scrollTopBtn">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Chatbot Toggle Button & Floating Dialog -->
+    <button class="chatbot-toggle" id="chatbot-toggle">
+        <span class="chat-badge"></span>
+        <i class="fas fa-comment-dots"></i>
+    </button>
+
+    <div class="chat-container glass-panel" id="chat-container">
+        <div class="chat-header">
+            <div class="chat-bot-profile">
+                <div class="chat-bot-avatar"><i class="fas fa-robot"></i></div>
+                <div class="chat-bot-info">
+                    <h4 class="text-white">Balaji Bot</h4>
+                    <span class="chat-bot-status">Online</span>
+                </div>
+            </div>
+            <button class="chat-close-btn" id="chat-close-btn"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <!-- Messages render dynamically via JS -->
+        </div>
+        <div style="padding: 0 15px; background: rgba(20, 20, 24, 0.95);">
+            <div class="chat-suggestions">
+                <button class="chat-suggestion-btn" onclick="handleSuggestion('timing')">Timings?</button>
+                <button class="chat-suggestion-btn" onclick="handleSuggestion('menu')">Show Menu</button>
+                <button class="chat-suggestion-btn" onclick="handleSuggestion('pizza')">Best Pizza?</button>
+                <button class="chat-suggestion-btn" onclick="handleSuggestion('dosa')">Best Dosa?</button>
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" class="chat-input" id="chat-input" placeholder="Type a message...">
+            <button class="chat-send-btn" id="chat-send-btn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- GSAP & Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <!-- AOS Scroll Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- SwiperJS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <!-- Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+    <!-- Custom Execution Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+</html>
